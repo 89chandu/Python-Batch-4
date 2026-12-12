@@ -36,6 +36,8 @@
 
 # #  example : + , - , * , / , // , % , **
 
+
+
 # # # +
 # # print(5+6)
 
@@ -103,7 +105,7 @@
 # x = 10
 
 # x += 8
-# # x = x + 4
+# x = x + 8
 # print(x)
 
 # # -=
@@ -157,13 +159,22 @@
 # # logical
 # # and , or , not
 
+# 4 > 5 or 5 < 6
+
+
 # # Bitwise
 
 # # Membership : 
 # # in , not in
 
+# a = 6
+# nums = [1,2,3,4,5]
+
+
 # # Identity
 # # is , is not
+
+
 
 
 

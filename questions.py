@@ -99,3 +99,22 @@ for i in range(1,101):
         # while 1 <= 12 and 1 <= 18:
 
         #     12 % 1 == and 18 % 1 == 0
+
+
+
+
+
+
+
+
+# Question:
+
+# Ek Python program likho jo user se ek positive integer input
+# le aur us number ke baare mein ye details print kare:
+
+
+# Number ke total digits count karo.
+# Number ke sabhi digits ka sum calculate karo.
+# Largest digit find karo.
+# Even digits ki count calculate karo.
+# Number Palindrome hai ya nahi, check karo.
