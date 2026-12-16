@@ -48,3 +48,20 @@ def change():
 change()  
 
 print("Outside",x)
+
+
+
+
+# example
+
+# balance = 5000
+
+# def deposit(amount):
+#     global balance
+
+#     balance = balance + amount
+#     print("Updated Balance :",balance)
+
+
+# deposit(2000)
+# deposit(100)
