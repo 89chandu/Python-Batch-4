@@ -1,18 +1,18 @@
 # # Recursion :
 # # jab function khud ko hee call kre use recursion kahte hai
 
-# # def greet():
-# #     print("Hello")
-# #     greet()
+def greet():
+    print("Hello")
+    greet()
 
-# # greet()   
+greet()   
 
 # # Recursion with base case
 
 # # def count(num):
 
-# #     if num == 0:
-# #         return
+    # if num == 0:
+    #     return
     
 # #     print(num)
 # #     count(num - 1)
