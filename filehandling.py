@@ -92,8 +92,48 @@
 
 # create , write , read
 
-file = open("test4.txt","w")
-file.write("Hello students")
-# file.seek(0)
-# print(file.read())
+# file = open("test4.txt","w")
+# file.write("Hello students")
+# # file.seek(0)
+# # print(file.read())
+
+
+
+
+# example without with
+
+# file = open("demo.txt","r")
+# data = file.read()
+# print(data)
+
+# file.close()
+
+# with open("demo.txt" , "r") as file2:
+
+#     data = file2.read()
+#     print(data)
+
+
+# flush()
+# flushka use buffered data ko
+#  file me write krne ke liye hota hai
+
+# file = open("demo.txt","w")
+
+# file.write("hello Python")
+
+# file.flush()
+# file.close()
+
+
+# truncate()
+# file size ko limit krne ke kaam me aata hai
+
+# file = open("demo.txt","r+")
+
+# # file.write("hello Python programming")
+
+# file.truncate(8)
+
+# file.close()
 
