@@ -18,10 +18,31 @@
 
 # Object class ka instace hota hai. 
 
-class Car:
+# class banti hai :
+# variables aur functions se milkr
 
-    brand = "BMW"
-    color = "Black"
+
+# class Car:
+#     brand = "BMW"
+#     color = "Black"
+
+#     def start(self):
+#         print("Cart Started")
+
+# #object
+
+# # objectname = ClassName() 
+
+# car1 = Car()
+# car2 = Car()
+# car3 = Car()
+
+# print(car1.brand)
+# print(car1.color)
+
+# car1.start()
+
+
 
     
 
@@ -30,6 +51,162 @@ class Car:
 
 
 
+# class Student:
+#     name = "Amit"
+#     age = 24
+
+#     def exam():
+#         print("i can give exam")
+
+# student1 = Student()  
+# student2 = Student()
+# student3 = Student()
 
 
 
+
+
+
+# What is Constructor ???
+
+# Constructor ek special method hai 
+# jo object create krte hee
+# automaticall call ho jati hai ??
+
+# python me : __init__()
+
+# class Student:
+
+#     def __init__(self):
+#         print("Constructor Called")
+        
+# student1 = Student()
+
+# Types of Constructor
+# Default Constructor
+# Constructor with parameter
+
+
+# class create ho rhi hai
+# class Student:
+
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
+
+# # object create kr rhe hai
+# s1 =  Student("Rahul",20)  
+# s2 = Student("Amit",24)
+
+
+# print(s1.name)
+# print(s1.age)
+
+# print(s2.name)
+# print(s2.age)
+
+
+
+# class 
+# object
+# constructor
+# __init__()
+
+
+# self:
+
+# class Student:
+
+#     def __init__(self,name,age,city):
+#         self.name = name
+#         self.age = age
+#         self.city = city
+
+
+# self.name = current  object ka name
+# self.age = current object ki age
+
+# name = constructor ko milne wala parameter
+# age = constructor ko milne wala parameter
+
+
+
+
+
+
+# class Mobile:
+#     def __init__(self,brand,price,color):
+
+#         self.brand = brand
+#         self.price = price
+#         self.color = color
+
+#     def show_details(self):
+#         print("Brand :",self.brand) 
+#         print("Price :",self.price)  
+#         print("Color:",self.color)
+
+# iphone17 = Mobile("Apple","124,000","Silver")
+# samsung26 = Mobile("Samsung","₹86000","Black")
+
+
+# samsung26.show_details()
+        
+
+
+
+
+
+# class Employee:
+
+#     def __init__(self,name,salary):
+#         self.name = name
+#         self.salary = salary
+
+# emp1 = Employee("Rahul",25000)
+# emp2 = Employee("Aman",30000)  
+
+# print(emp1.name)
+# print(emp2.salary)
+
+
+           
+
+
+
+
+# Instance Variable Vs Class Variable
+
+# Instance variable :
+# instance variable wo variable wo varibale hai jo ,
+# har object ke liye sepratelty create hote hai
+
+# mtlb har object kee apni value hoti hai
+
+class Student:
+
+    def __init__(self,name,age):
+        self.name = name
+        self.age = age
+
+student1 = Student("Sanjay",20)
+student2 = Student("Aman",24)
+
+
+# class Varibale :
+# ye class ke sabhi objects ke liye common hote hai
+
+class Student:
+    name = "Amit"
+    age = 24
+
+
+
+
+
+
+
+
+
+
+        
