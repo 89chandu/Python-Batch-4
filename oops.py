@@ -83,7 +83,7 @@
 # student1 = Student()
 
 # Types of Constructor
-# Default Constructor
+# Default Constructor 
 # Constructor with parameter
 
 
@@ -183,22 +183,22 @@
 
 # mtlb har object kee apni value hoti hai
 
-class Student:
+# class Student:
 
-    def __init__(self,name,age):
-        self.name = name
-        self.age = age
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
 
-student1 = Student("Sanjay",20)
-student2 = Student("Aman",24)
+# student1 = Student("Sanjay",20)
+# student2 = Student("Aman",24)
 
 
-# class Varibale :
-# ye class ke sabhi objects ke liye common hote hai
+# # class Varibale :
+# # ye class ke sabhi objects ke liye common hote hai
 
-class Student:
-    name = "Amit"
-    age = 24
+# class Student:
+#     name = "Amit"
+#     age = 24
 
 
 
@@ -210,3 +210,96 @@ class Student:
 
 
         
+# instance Method :
+
+# aisi method jo object ke data ke sath kaam krti hai
+# use instance method kaha jata hai ?
+
+
+
+# class Student:
+
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
+
+#     def show_details(self):
+
+#         print("Name :",self.name)
+#         print("Age :",self.age)
+
+
+# student1 = Student("Sanjay",20)
+# student2 = Student("Aman",24)
+
+# student1.show_details()
+# student2.show_details()
+
+
+# class method
+
+
+
+# class Student:
+
+#     def __init__(self):
+#         name = "rahul"
+      
+
+#     def show_details(self):
+#         print("Age :",25)
+
+
+# s1 = Student()  
+
+# s1.show_details()
+
+
+
+
+# @classmethod
+# class method aisi method hoti hai jo 
+# class variable ke data ko change krti hai
+
+# class Student:
+
+#     school = "ABC School"
+
+#     @classmethod
+#     def change_school(cls,new_school):
+#         cls.school = new_school
+
+
+# Student.change_school("XYZ School")
+
+# print(Student.school)
+
+
+
+
+
+# Static Method :
+
+# @staticmethod
+
+class Calcultor:
+
+    @staticmethod
+    def add(a,b):
+        return a + b
+
+result = Calcultor.add(10,20)
+print(result)
+
+
+# instance method : self
+# class method : cls @classmethod
+# static method : @staticmethod
+
+
+
+
+    
+
+
+    
