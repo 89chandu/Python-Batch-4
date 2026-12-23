@@ -282,14 +282,14 @@
 
 # @staticmethod
 
-class Calcultor:
+# class Calcultor:
 
-    @staticmethod
-    def add(a,b):
-        return a + b
+#     @staticmethod
+#     def add(a,b):
+#         return a + b
 
-result = Calcultor.add(10,20)
-print(result)
+# result = Calcultor.add(10,20)
+# print(result)
 
 
 # instance method : self

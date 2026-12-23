@@ -100,4 +100,63 @@
 # obj.mother_quality()
 
 
-# 
+
+# Multilevel Inheritance
+# ek class dusri class ko inherit krti hai , aur phir 
+# teesri class us , second class ko inherit krti hai
+
+# Grandparent -> Parent - > Child
+
+# class GrandFather:
+#     def grandfather_property(self):
+#         print("Grand Father Has House")
+
+# class Father(GrandFather):
+#     def father_property(self):
+#         print("Father Has Car")   
+
+# class Son(Father):
+#     def son_property(self):
+#         print("Son Has a Bike")
+
+
+# s1 = Son()
+# f1 = Father()
+
+# f1.grandfather_property()
+# f1.father_property()
+# # f1.son_property()
+
+
+
+
+# Multilevel Inheritance with constructor
+
+class Person:
+
+    def __init__(self,name):
+        self.name = name
+
+class Employee(Person): 
+
+    def __init__(self, name,salary):
+        Person.__init__(self,name)  
+        self.salary = salary 
+
+class Manager(Employee):
+
+    def __init__(self, name, salary,department):
+        Employee.__init__(self,name, salary)
+        self.department = department 
+
+    def display(self):
+
+        print("Name :",self.name)
+        print("Salary :",self.salary)
+        print("Department :",self.department)
+
+manager1 = Manager("Rahul",40000,"IT")  
+manager1.display()      
+
+        
+
