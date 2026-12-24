@@ -132,31 +132,149 @@
 
 # Multilevel Inheritance with constructor
 
-class Person:
+# class Person:
 
-    def __init__(self,name):
-        self.name = name
+#     def __init__(self,name):
+#         self.name = name
 
-class Employee(Person): 
+# class Employee(Person): 
 
-    def __init__(self, name,salary):
-        Person.__init__(self,name)  
-        self.salary = salary 
+#     def __init__(self, name,salary):
+#         Person.__init__(self,name)  
+#         self.salary = salary 
 
-class Manager(Employee):
+# class Manager(Employee):
 
-    def __init__(self, name, salary,department):
-        Employee.__init__(self,name, salary)
-        self.department = department 
+#     def __init__(self, name, salary,department):
+#         Employee.__init__(self,name, salary)
+#         self.department = department 
 
-    def display(self):
+#     def display(self):
 
-        print("Name :",self.name)
-        print("Salary :",self.salary)
-        print("Department :",self.department)
+#         print("Name :",self.name)
+#         print("Salary :",self.salary)
+#         print("Department :",self.department)
 
-manager1 = Manager("Rahul",40000,"IT")  
-manager1.display()      
+# manager1 = Manager("Rahul",40000,"IT")  
+# manager1.display()      
 
         
+
+
+
+# Hierarchical Inheritance 
+# ek parent class ko multiple child classes inherit krti hai 
+
+# 1 Parent - > Multiple Child
+
+class Father:
+
+    def __init__(self,father_name):
+        self.father_name = father_name
+    
+    def father_property(self):
+        print("Father has a house")
+
+class Son(Father):
+
+    def __init__(self, father_name,son_name):
+        super().__init__(father_name)
+
+        self.son_name = son_name
+
+    def son_property(self):
+        print("Son has a bike") 
+        print("father name :",self.father_name)  
+        print("Name :",self.son_name)
+
+class Daughter(Father):
+
+    def daughter_property(self):
+        print("Daughter has a laptop")  
+
+son1 = Son("ram", "love")
+son1.son_property()      
+
+
+                 
+
+
+
+
+# Super()
+
+# child class ke andr super() ka use ,
+# parent class kee methods aur constructor 
+# ko call krne ke liye hota hai
+
+# class Parent:
+
+#     def __init__(self):
+#         print("Parent Construtor")
+
+# class Child(Parent):
+
+#     def __init__(self):
+#         Parent.__init__(self)
+#         print("Child Constructor")
+
+# obj = Child()    
+
+
+# with super 
+
+# class Parent:
+
+#     def __init__(self):
+#         print("Parent Construtor")
+
+# class Child(Parent):
+
+#     def __init__(self):
+#         super().__init__()
+#         print("Child Constructor")
+
+# obj = Child()        
+           
+
+
+#  Hybrid  
+
+# 2 ya 2 se jyada , types of inheritance ka combination
+# use hybrid inhertiance
+
+# A -> B 
+# B + C - > A  
+
+
+class A:
+    def show_a(self):
+        print("This is class A")
+
+class B(A):
+    def show_b(self):
+        print("This is class B")
+
+class C(A):
+    def show_c(self):
+        print("This is class C")  
+
+class D(B,C):
+    def show_d(self):
+        print("Thisn is class D")
+
+obj = D()
+
+obj.show_a()
+obj.show_b()
+obj.show_c()
+obj.show_d()
+
+
+
+
+
+
+
+
 
