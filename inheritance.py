@@ -261,7 +261,7 @@ class C(A):
 
 class D(B,C):
     def show_d(self):
-        print("Thisn is class D")
+        print("This is class D")
 
 obj = D()
 
