@@ -122,15 +122,21 @@
 # obj.add(10,20)
 
 # Method Overloading Using *args
+# *kargs
 
-class Calculator:
-    def add(self,*args):
-        total = 0
 
-        for num in args:
-            total = total + num
-        print(total) 
+# class Calculator:
+#     def add(self,*args):
+#         total = 0
+
+#         for num in args:
+#             total = total + num
+#         print(total) 
         
            
+# clc = Calculator()
+# clc.add(2)
+
+
 
 
