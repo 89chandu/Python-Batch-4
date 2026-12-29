@@ -79,7 +79,15 @@ class Student:
         self.marks = marks
 
     def __add__(self, other):
-        return self.marks + other.marks    
+        return self.marks + other.marks   
+
+s1 = Student(80)
+s2 = Student(90)
+
+result = s1 + s2
+print("Total Marks :",result)
+
+
 
 
 
