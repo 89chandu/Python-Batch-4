@@ -79,11 +79,49 @@ class BankAccount:
         else:
             print("Paisa nhi hai ")
 
+    def get_balance(self):
+        return self.__balance        
+
 
 ac1 = BankAccount(1000)
 print(ac1.__balance)
 
 # ac1.deposit(1000)
+
+
+
+# Getter and Setter Method
+# Private variable ko acces and update krne ke liye 
+# getter and setter method use hoti hai
+
+# class Student:
+
+#     def __init__(self,marks):
+#         self.__marks = marks
+
+#     #getter
+#     def get_marks(self):
+#         return self.__marks
+
+#     # setter
+#     def set_marks(self,marks):
+#         if 0 <= marks <=100:
+#             self.__marks = marks
+#         else:
+#             print("Invalid marks")    
+
+
+# s1 = Student(88)
+
+# s1.set_marks(89)
+# print(s1.get_marks())
+
+
+
+        
+
+
+
 
 
 
